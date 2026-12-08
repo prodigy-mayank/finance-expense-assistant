@@ -1,0 +1,16 @@
+{
+  "python": "3.12.14",
+  "tests_passed": 16,
+  "live_http_health": 200,
+  "live_http_analyze": 200,
+  "live_http_batch_100": 200,
+  "batch_100_seconds_single_run": 0.965,
+  "not_run": [
+    "Live OpenAI calls",
+    "Docker build",
+    "Gated 4.5M dataset importer",
+    "Million-row benchmark"
+  ],
+  "public_source_rows": 970,
+  "synthetic_rows": 100000
+}

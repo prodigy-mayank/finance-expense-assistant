@@ -1,0 +1,7 @@
+[
+ {"id":"POL-001","text":"Demo policy only. Expenses above INR 10000 require manager review. This threshold is invented for this project and is not law or a real company policy."},
+ {"id":"POL-002","text":"Demo policy only. Every expense requires a receipt. A missing receipt requires human review, not automatic rejection."},
+ {"id":"POL-003","text":"A statistical anomaly is not proof of fraud or a policy violation. Review the source receipt, business purpose and transaction context before deciding."},
+ {"id":"POL-004","text":"Predicted categories are suggestions. Low classifier confidence requires manual category review. The assistant cannot approve, reject or pay an expense."},
+ {"id":"POL-005","text":"This prototype supports positive INR expenses only. Other currencies, refunds and negative amounts require a separate validated workflow."}
+]

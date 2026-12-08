@@ -1,0 +1,17 @@
+{
+  "repository": "Sumeetgpt/indian-transaction-categorization-synthetic",
+  "revision": "3d999ade82265b95f66db004f967cc3219009df6",
+  "source_kind": "public synthetic; no real financial records",
+  "files": {
+    "public_transactions.csv": {
+      "url": "https://huggingface.co/datasets/Sumeetgpt/indian-transaction-categorization-synthetic/resolve/3d999ade82265b95f66db004f967cc3219009df6/synthetic_indian_transactions.csv",
+      "sha256": "a9100482bcc396d799d15d5653b52b59823d76cd2b69ff06408e2c72e26fc088",
+      "bytes": 52025
+    },
+    "PUBLIC_DATASET_CARD.md": {
+      "url": "https://huggingface.co/datasets/Sumeetgpt/indian-transaction-categorization-synthetic/resolve/3d999ade82265b95f66db004f967cc3219009df6/README.md",
+      "sha256": "c67f534cfbca0a51a7ec04df3b65df9ad5b3878b34e92062c49291e0ec8637fe",
+      "bytes": 3783
+    }
+  }
+}

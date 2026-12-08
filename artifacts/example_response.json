@@ -1,0 +1,65 @@
+{
+  "expense": {
+    "transaction_id": "DEMO-001",
+    "description": "UPI Swiggy lunch payment",
+    "amount": 25000.0,
+    "currency": "INR",
+    "occurred_at": "2026-01-12T02:00:00",
+    "receipt_present": false
+  },
+  "assessment": {
+    "category": "Eating Out",
+    "classifier_probability": 0.1899,
+    "classification_needs_review": true,
+    "anomaly_score": 0.691497,
+    "threshold": 0.64357601618573,
+    "statistical_anomaly": true,
+    "anomaly_interpretation": "Statistical rarity under synthetic baseline; not proof of fraud."
+  },
+  "policy_flags": [
+    {
+      "id": "POL-001",
+      "reason": "Amount exceeds demo INR 10000 review threshold"
+    },
+    {
+      "id": "POL-002",
+      "reason": "Receipt missing"
+    },
+    {
+      "id": "POL-004",
+      "reason": "Low category confidence"
+    }
+  ],
+  "citations": [
+    {
+      "id": "POL-003",
+      "text": "A statistical anomaly is not proof of fraud or a policy violation. Review the source receipt, business purpose and transaction context before deciding.",
+      "score": 0.2968
+    },
+    {
+      "id": "POL-002",
+      "text": "Demo policy only. Every expense requires a receipt. A missing receipt requires human review, not automatic rejection.",
+      "score": null
+    },
+    {
+      "id": "POL-004",
+      "text": "Predicted categories are suggestions. Low classifier confidence requires manual category review. The assistant cannot approve, reject or pay an expense.",
+      "score": null
+    },
+    {
+      "id": "POL-001",
+      "text": "Demo policy only. Expenses above INR 10000 require manager review. This threshold is invented for this project and is not law or a real company policy.",
+      "score": null
+    }
+  ],
+  "explanation": "Suggested category: Eating Out. Statistical anomaly: True. Amount exceeds demo INR 10000 review threshold; Receipt missing; Low category confidence Statistical rarity is not proof of fraud. Human review is required for flagged transactions.",
+  "trace": [
+    "score",
+    "policy",
+    "retrieve",
+    "explain"
+  ],
+  "agent_findings": [],
+  "mode": "offline_evidence_summary",
+  "llm_status": "disabled"
+}

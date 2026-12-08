@@ -1,0 +1,4 @@
+Command: python -m pytest -q
+16 passed, 1 warning in 4.20s
+Warning: runtime anyio pytest plugin uses a pytest alias scheduled for removal in pytest 10.
+Includes scripted tool-model tests; no live paid LLM calls.
