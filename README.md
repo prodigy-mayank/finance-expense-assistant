@@ -1,6 +1,6 @@
 # Finance Expense Classification & Anomaly Detection Assistant
 
-A runnable **personal portfolio prototype** by Mayank Malhotra, developed with AI assistance. It demonstrates a multi-step expense-review workflow combining classical ML, deterministic policy checks, vector retrieval, and an optional LLM-based explanation path.
+ It demonstrates a multi-step expense-review workflow combining classical ML, deterministic policy checks, vector retrieval, and an optional LLM-based explanation path.
 
 Read `docs/WALKTHROUGH.md` before discussing the project. Review, run, and modify the implementation so you can accurately explain your own contribution and the design trade-offs.
 
